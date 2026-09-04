@@ -6,6 +6,7 @@ namespace QuerNamorarCmg
         {
             InitializeComponent();
         }
+        Random random = new Random();
 
         private void label1_Click(object sender, EventArgs e)
         {
@@ -19,7 +20,7 @@ namespace QuerNamorarCmg
 
         private void button1_MouseHover(object sender, EventArgs e)
         {
-            Random random = new Random();
+            
 
             int maxX = this.ClientSize.Width - button1.Width;
             int maxY = this.ClientSize.Height - button1.Height;
